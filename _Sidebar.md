@@ -2,7 +2,7 @@
 
   * [Command Line Interface](Command Line Interface)
   * Implementation
-    * [Main](Main)
+    * [Main](Home)
     * [Server](Server)
     * [ConnectionFactory](ConnectionFactory)
     * [Logging](Logging)
