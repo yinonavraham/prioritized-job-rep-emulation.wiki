@@ -19,6 +19,7 @@ or (if the Main class is defined in the jar):
 
 Available commands:
 
+| Command | Description |
 | StartServer | Start the server on the local host. This command requires the port on which the server will listen. In addition, the target dispatcher details can also be supplied (optional). If the target dispatcher is given, the server will be started and will attempt to register in the dispatcher.|
 |:------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | StopServer | Stop the server on the local host. This command requires the port on which the server listens.|
