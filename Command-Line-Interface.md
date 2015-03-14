@@ -19,19 +19,19 @@ or (if the Main class is defined in the jar):
 
 Available commands:
 
-| Command | Description |
-| StartServer | Start the server on the local host. This command requires the port on which the server will listen. In addition, the target dispatcher details can also be supplied (optional). If the target dispatcher is given, the server will be started and will attempt to register in the dispatcher.|
-|:------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| StopServer | Stop the server on the local host. This command requires the port on which the server listens.|
-| RegisterServer | Register the server (on the local host) in the target dispatcher. This command requires the port on which the server listens and the target dispatcher details.|
-| StartDispatcher | Start the dispatcher on the local host. This command requires the port on which the dispatcher will listen.|
-| StopDispatcher | Stop the dispatcher on the local host. This command requires the port on which the dispatcher listens.|
-| StartClient | Start the client. This command requires the target dispatcher details - to which the client will send its job requests.|
-| StopClient | Stop the client ???.|
+| Command | Description|
+| :--- | :--- |
+| StartServer | Start the server on the local host. This command requires the port on which the server will listen. In addition, the target dispatcher details can also be supplied (optional). If the target dispatcher is given, the server will be started and will attempt to register in the dispatcher.|  
+| StopServer | Stop the server on the local host. This command requires the port on which the server listens.|  
+| RegisterServer | Register the server (on the local host) in the target dispatcher. This command requires the port on which the server listens and the target dispatcher details.|  
+| StartDispatcher | Start the dispatcher on the local host. This command requires the port on which the dispatcher will listen.|  
+| StopDispatcher | Stop the dispatcher on the local host. This command requires the port on which the dispatcher listens.|  
+| StartClient | Start the client. This command requires the target dispatcher details - to which the client will send its job requests.|  
+| StopClient | Stop the client ???.|  
 
 ### `-port <port_number>` ###
 
-The port, an integer in the domain: [[1024..65535]]. This argument's meaning depends on the specific command (see "`-cmd`").
+The port, an integer in the domain: `[1024..65535]`. This argument's meaning depends on the specific command (see "`-cmd`").
 
 ### `-target <host>:<port>` ###
 The target entity. This argument's meaning depends on the specific command (see "`-cmd`").
