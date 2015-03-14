@@ -8,4 +8,4 @@ The `ConnectionFactory` is used in order to create a connection (more correctly 
 
 ### `Server createServerConnection(String host, int port)` ###
 
-Create a proxy for a server which is running on `host` and listens on `port`. The returned object implements the [Server](Server.md) interface.
+Create a proxy for a server which is running on `host` and listens on `port`. The returned object implements the [Server](Server) interface.
