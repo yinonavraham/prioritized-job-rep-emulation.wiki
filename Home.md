@@ -4,7 +4,7 @@ The `ty.tech.prioritizedJobRep.Main` class is the entrance point of the applicat
 
 # Details #
 
-See [Command Line Interface](../CommandLineInterface) for further details
+See [Command Line Interface] for further details
 
 # Notes #
 
